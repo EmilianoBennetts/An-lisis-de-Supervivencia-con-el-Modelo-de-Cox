@@ -1,0 +1,1001 @@
+﻿id,edad_emision,fumador,genero,producto,tiempo_meses,estatus,tipo
+1,60-65,Desconocido,Femenino,Otro,53.76,0,Censura
+2,60-65,No fumador,Masculino,Vida entera,18.15,1,Muerte
+3,66-70,No fumador,Masculino,Otro,22.64,0,Censura
+4,60-65,No fumador,Masculino,Otro,19.51,0,Censura
+5,60-65,No fumador,Femenino,Otro,21.44,1,Muerte
+6,60-65,No fumador,Masculino,Temporal,16.98,1,Muerte
+7,60-65,No fumador,Masculino,Otro,10.68,1,Muerte
+8,66-70,No fumador,Masculino,Otro,9.73,1,Muerte
+9,60-65,Desconocido,Masculino,Otro,9.25,1,Muerte
+10,60-65,No fumador,Femenino,Temporal,7.79,1,Muerte
+11,60-65,Fumador,Masculino,Temporal,2.73,1,Muerte
+12,60-65,No fumador,Femenino,Otro,5.03,1,Muerte
+13,60-65,No fumador,Femenino,Temporal,21.89,0,Censura
+14,66-70,No fumador,Masculino,Otro,31.39,1,Muerte
+15,60-65,No fumador,Masculino,Temporal,31.63,1,Muerte
+16,60-65,Desconocido,Femenino,Temporal,10.35,1,Muerte
+17,60-65,Desconocido,Masculino,Temporal,8.34,1,Muerte
+18,60-65,No fumador,Masculino,Otro,34.71,0,Censura
+19,60-65,No fumador,Masculino,Otro,15.65,1,Muerte
+20,60-65,No fumador,Masculino,Otro,17.81,0,Censura
+21,60-65,No fumador,Masculino,Temporal,7.04,1,Muerte
+22,60-65,No fumador,Masculino,Temporal,32.45,1,Muerte
+23,60-65,No fumador,Femenino,Temporal,8.8,1,Muerte
+24,60-65,Desconocido,Masculino,Temporal,7.36,1,Muerte
+25,66-70,No fumador,Masculino,Otro,14.56,0,Censura
+26,60-65,No fumador,Masculino,Otro,7.88,1,Muerte
+27,60-65,Desconocido,Masculino,Otro,13.94,1,Muerte
+28,60-65,No fumador,Masculino,Otro,5.52,0,Censura
+29,71-75,No fumador,Femenino,Temporal,18.7,0,Censura
+30,60-65,No fumador,Masculino,Vida universal,2.68,1,Muerte
+31,60-65,No fumador,Femenino,Otro,13.91,1,Muerte
+32,66-70,No fumador,Femenino,Temporal,17.32,1,Muerte
+33,60-65,No fumador,Femenino,Temporal,27.2,1,Muerte
+34,66-70,No fumador,Masculino,Otro,1.4,1,Muerte
+35,66-70,No fumador,Masculino,Vida universal,5.68,1,Muerte
+36,60-65,No fumador,Masculino,Temporal,4.87,1,Muerte
+37,60-65,No fumador,Femenino,Vida entera,14.14,1,Muerte
+38,60-65,No fumador,Femenino,Otro,9.22,1,Muerte
+39,60-65,No fumador,Femenino,Vida universal,13.54,1,Muerte
+40,60-65,Fumador,Masculino,Otro,13.05,1,Muerte
+41,60-65,No fumador,Femenino,Temporal,11.1,1,Muerte
+42,60-65,No fumador,Masculino,Otro,15.43,0,Censura
+43,60-65,No fumador,Masculino,Otro,4.81,1,Muerte
+44,60-65,No fumador,Masculino,Otro,22.62,0,Censura
+45,60-65,No fumador,Masculino,Vida universal,6.45,1,Muerte
+46,60-65,Desconocido,Femenino,Temporal,21.18,0,Censura
+47,66-70,No fumador,Masculino,Otro,14.44,1,Muerte
+48,60-65,Desconocido,Masculino,Temporal,7.89,1,Muerte
+49,60-65,No fumador,Masculino,Otro,9.76,1,Muerte
+50,60-65,No fumador,Masculino,Temporal,2.49,1,Muerte
+51,60-65,No fumador,Masculino,Temporal,9.42,1,Muerte
+52,60-65,No fumador,Femenino,Otro,15.5,1,Muerte
+53,60-65,No fumador,Masculino,Otro,8.2,1,Muerte
+54,60-65,Desconocido,Masculino,Otro,1.88,1,Muerte
+55,66-70,No fumador,Femenino,Otro,9.51,1,Muerte
+56,60-65,Desconocido,Masculino,Otro,4.86,1,Muerte
+57,66-70,Desconocido,Masculino,Temporal,1.73,1,Muerte
+58,60-65,Desconocido,Masculino,Temporal,19.97,1,Muerte
+59,60-65,No fumador,Masculino,Otro,41.1,0,Censura
+60,60-65,No fumador,Masculino,Otro,2.12,1,Muerte
+61,60-65,No fumador,Masculino,Otro,14.84,1,Muerte
+62,60-65,No fumador,Masculino,Vida entera,13.07,1,Muerte
+63,60-65,No fumador,Masculino,Otro,11.13,1,Muerte
+64,60-65,No fumador,Masculino,Otro,32.71,1,Muerte
+65,66-70,No fumador,Femenino,Vida universal,7.35,1,Muerte
+66,66-70,No fumador,Masculino,Temporal,14.63,1,Muerte
+67,60-65,No fumador,Femenino,Otro,13.36,0,Censura
+68,60-65,No fumador,Femenino,Otro,7.29,1,Muerte
+69,60-65,No fumador,Femenino,Temporal,2.79,1,Muerte
+70,66-70,No fumador,Masculino,Vida entera,19.54,0,Censura
+71,66-70,No fumador,Masculino,Temporal,12.9,1,Muerte
+72,71-75,No fumador,Masculino,Vida universal,11.29,1,Muerte
+73,60-65,No fumador,Masculino,Temporal,3.36,0,Censura
+74,60-65,No fumador,Masculino,Vida entera,51.25,0,Censura
+75,60-65,Desconocido,Femenino,Otro,12.23,1,Muerte
+76,60-65,No fumador,Masculino,Otro,8.9,1,Muerte
+77,60-65,No fumador,Femenino,Otro,15.93,1,Muerte
+78,66-70,No fumador,Masculino,Otro,36.49,1,Muerte
+79,60-65,No fumador,Masculino,Vida universal,9.03,1,Muerte
+80,60-65,No fumador,Masculino,Temporal,39.96,1,Muerte
+81,60-65,No fumador,Masculino,Otro,10.5,1,Muerte
+82,60-65,No fumador,Masculino,Temporal,11.72,1,Muerte
+83,60-65,No fumador,Masculino,Otro,17.61,1,Muerte
+84,66-70,Desconocido,Femenino,Temporal,8.33,1,Muerte
+85,60-65,No fumador,Masculino,Temporal,12.12,0,Censura
+86,60-65,No fumador,Femenino,Otro,31.83,0,Censura
+87,60-65,No fumador,Femenino,Otro,21.29,1,Muerte
+88,60-65,No fumador,Masculino,Otro,2.27,1,Muerte
+89,66-70,No fumador,Masculino,Vida universal,8.79,1,Muerte
+90,60-65,No fumador,Masculino,Otro,18.63,0,Censura
+91,60-65,No fumador,Femenino,Otro,13.86,0,Censura
+92,66-70,No fumador,Masculino,Vida entera,15.71,1,Muerte
+93,60-65,No fumador,Masculino,Otro,9.59,1,Muerte
+94,60-65,No fumador,Masculino,Otro,3.48,1,Muerte
+95,76-80,No fumador,Masculino,Otro,33.97,1,Muerte
+96,60-65,Fumador,Femenino,Otro,32.3,1,Muerte
+97,66-70,No fumador,Femenino,Vida universal,8.93,1,Muerte
+98,60-65,No fumador,Masculino,Temporal,5.76,1,Muerte
+99,60-65,Desconocido,Masculino,Otro,42.24,1,Muerte
+100,60-65,No fumador,Masculino,Otro,51.69,0,Censura
+101,60-65,No fumador,Masculino,Otro,49.82,1,Muerte
+102,60-65,No fumador,Masculino,Otro,10.33,1,Muerte
+103,60-65,No fumador,Masculino,Otro,6.05,1,Muerte
+104,60-65,No fumador,Femenino,Otro,13.44,1,Muerte
+105,60-65,No fumador,Masculino,Vida entera,4.28,1,Muerte
+106,60-65,No fumador,Femenino,Otro,29.27,0,Censura
+107,60-65,Desconocido,Masculino,Temporal,5.86,1,Muerte
+108,60-65,Fumador,Masculino,Temporal,8.8,1,Muerte
+109,60-65,No fumador,Masculino,Otro,10.78,1,Muerte
+110,60-65,No fumador,Femenino,Otro,22.88,1,Muerte
+111,60-65,No fumador,Masculino,Otro,12.96,1,Muerte
+112,60-65,Desconocido,Masculino,Otro,36.58,1,Muerte
+113,71-75,No fumador,Masculino,Otro,15.43,1,Muerte
+114,66-70,No fumador,Masculino,Temporal,16.5,1,Muerte
+115,60-65,No fumador,Masculino,Otro,26.7,1,Muerte
+116,60-65,No fumador,Femenino,Otro,3.97,1,Muerte
+117,60-65,Fumador,Masculino,Vida universal,9.21,1,Muerte
+118,60-65,No fumador,Femenino,Otro,19.34,0,Censura
+119,60-65,No fumador,Masculino,Temporal,12.16,1,Muerte
+120,71-75,No fumador,Femenino,Otro,15.5,1,Muerte
+121,66-70,No fumador,Masculino,Vida entera,36.36,1,Muerte
+122,66-70,No fumador,Masculino,Vida universal,5.18,1,Muerte
+123,66-70,No fumador,Masculino,Temporal,12.16,0,Censura
+124,60-65,No fumador,Masculino,Otro,12.73,1,Muerte
+125,60-65,No fumador,Masculino,Otro,40.44,1,Muerte
+126,60-65,No fumador,Masculino,Temporal,14.31,1,Muerte
+127,60-65,Fumador,Masculino,Temporal,18.48,1,Muerte
+128,60-65,Desconocido,Masculino,Otro,22.1,0,Censura
+129,60-65,No fumador,Femenino,Otro,18.13,1,Muerte
+130,60-65,No fumador,Masculino,Otro,23.74,1,Muerte
+131,71-75,No fumador,Femenino,Otro,23.25,1,Muerte
+132,66-70,No fumador,Masculino,Otro,21.11,1,Muerte
+133,60-65,No fumador,Masculino,Otro,26.02,1,Muerte
+134,60-65,No fumador,Masculino,Otro,16.19,0,Censura
+135,60-65,No fumador,Masculino,Temporal,22.34,1,Muerte
+136,60-65,No fumador,Masculino,Otro,10.42,1,Muerte
+137,60-65,No fumador,Femenino,Vida universal,10.52,1,Muerte
+138,60-65,No fumador,Masculino,Temporal,6.46,1,Muerte
+139,66-70,No fumador,Femenino,Otro,35.73,1,Muerte
+140,60-65,Fumador,Masculino,Temporal,9.17,1,Muerte
+141,66-70,No fumador,Masculino,Otro,22.83,1,Muerte
+142,60-65,No fumador,Masculino,Vida entera,12.24,1,Muerte
+143,60-65,No fumador,Femenino,Temporal,2.01,1,Muerte
+144,60-65,No fumador,Masculino,Otro,17.77,1,Muerte
+145,60-65,No fumador,Femenino,Temporal,1.8,1,Muerte
+146,60-65,No fumador,Masculino,Otro,20.07,1,Muerte
+147,60-65,No fumador,Masculino,Temporal,11.34,1,Muerte
+148,60-65,No fumador,Femenino,Vida entera,52.12,0,Censura
+149,60-65,No fumador,Masculino,Otro,19.49,0,Censura
+150,60-65,No fumador,Masculino,Otro,23.02,1,Muerte
+151,66-70,No fumador,Masculino,Otro,0.78,1,Muerte
+152,60-65,No fumador,Masculino,Otro,50.02,1,Muerte
+153,60-65,No fumador,Masculino,Otro,3.76,1,Muerte
+154,60-65,Desconocido,Masculino,Temporal,13.67,1,Muerte
+155,66-70,Fumador,Femenino,Vida universal,12.18,1,Muerte
+156,60-65,No fumador,Masculino,Otro,23.51,1,Muerte
+157,60-65,No fumador,Masculino,Otro,6.55,1,Muerte
+158,60-65,Fumador,Masculino,Otro,8.25,0,Censura
+159,60-65,No fumador,Masculino,Vida universal,15.36,1,Muerte
+160,60-65,No fumador,Masculino,Temporal,27.21,1,Muerte
+161,66-70,No fumador,Femenino,Temporal,3.84,1,Muerte
+162,60-65,No fumador,Masculino,Otro,4.09,1,Muerte
+163,66-70,Fumador,Masculino,Temporal,2.49,1,Muerte
+164,66-70,Fumador,Femenino,Otro,9.02,1,Muerte
+165,66-70,No fumador,Femenino,Otro,8.7,1,Muerte
+166,60-65,No fumador,Masculino,Temporal,7.72,1,Muerte
+167,60-65,No fumador,Masculino,Temporal,31.6,1,Muerte
+168,60-65,No fumador,Femenino,Otro,21.31,1,Muerte
+169,60-65,Desconocido,Masculino,Otro,16.34,1,Muerte
+170,60-65,No fumador,Masculino,Vida universal,5.74,1,Muerte
+171,71-75,No fumador,Masculino,Otro,6.44,1,Muerte
+172,60-65,No fumador,Masculino,Otro,3.25,0,Censura
+173,60-65,No fumador,Masculino,Temporal,10.84,1,Muerte
+174,60-65,No fumador,Femenino,Temporal,8.57,1,Muerte
+175,66-70,No fumador,Masculino,Otro,17.85,0,Censura
+176,60-65,Desconocido,Femenino,Otro,27.33,1,Muerte
+177,60-65,Fumador,Masculino,Temporal,10.2,1,Muerte
+178,60-65,No fumador,Masculino,Otro,23.04,1,Muerte
+179,60-65,No fumador,Masculino,Vida universal,4.83,1,Muerte
+180,60-65,Desconocido,Masculino,Otro,13.55,1,Muerte
+181,66-70,No fumador,Femenino,Temporal,9.36,1,Muerte
+182,60-65,No fumador,Masculino,Otro,37.35,1,Muerte
+183,66-70,No fumador,Masculino,Otro,1.24,1,Muerte
+184,71-75,No fumador,Femenino,Vida entera,17.9,0,Censura
+185,60-65,No fumador,Masculino,Vida entera,17.49,1,Muerte
+186,60-65,Fumador,Masculino,Temporal,10.49,1,Muerte
+187,66-70,No fumador,Masculino,Otro,19.93,1,Muerte
+188,60-65,No fumador,Femenino,Vida entera,16.02,0,Censura
+189,60-65,No fumador,Femenino,Otro,18.06,1,Muerte
+190,60-65,No fumador,Femenino,Otro,12.3,1,Muerte
+191,60-65,No fumador,Masculino,Otro,1.73,0,Censura
+192,60-65,No fumador,Masculino,Vida universal,29.45,1,Muerte
+193,60-65,No fumador,Masculino,Otro,11.55,1,Muerte
+194,60-65,No fumador,Femenino,Otro,23.51,1,Muerte
+195,60-65,No fumador,Femenino,Otro,2.2,1,Muerte
+196,76-80,No fumador,Masculino,Otro,16.26,1,Muerte
+197,60-65,Fumador,Masculino,Otro,13.31,0,Censura
+198,60-65,No fumador,Masculino,Vida entera,32.06,1,Muerte
+199,66-70,Desconocido,Femenino,Otro,6.88,1,Muerte
+200,60-65,No fumador,Masculino,Otro,10.78,1,Muerte
+201,66-70,No fumador,Femenino,Vida universal,9.38,1,Muerte
+202,66-70,No fumador,Masculino,Temporal,3.92,1,Muerte
+203,60-65,No fumador,Femenino,Otro,23.28,0,Censura
+204,60-65,No fumador,Femenino,Otro,11.83,1,Muerte
+205,60-65,No fumador,Masculino,Otro,12.36,1,Muerte
+206,60-65,Desconocido,Femenino,Otro,2.68,1,Muerte
+207,71-75,No fumador,Masculino,Otro,3.14,1,Muerte
+208,60-65,No fumador,Masculino,Temporal,14.02,1,Muerte
+209,60-65,No fumador,Femenino,Temporal,20.82,1,Muerte
+210,66-70,No fumador,Masculino,Otro,11.48,0,Censura
+211,66-70,No fumador,Masculino,Otro,4.06,1,Muerte
+212,60-65,No fumador,Femenino,Otro,30.99,1,Muerte
+213,76-80,No fumador,Masculino,Vida universal,11.18,1,Muerte
+214,66-70,Desconocido,Masculino,Otro,1.14,1,Muerte
+215,76-80,No fumador,Masculino,Otro,22.39,1,Muerte
+216,60-65,No fumador,Masculino,Otro,3.9,1,Muerte
+217,60-65,Desconocido,Masculino,Temporal,6.76,1,Muerte
+218,66-70,Fumador,Masculino,Otro,5.08,1,Muerte
+219,66-70,No fumador,Masculino,Temporal,2.03,1,Muerte
+220,60-65,No fumador,Masculino,Otro,18.3,1,Muerte
+221,60-65,Fumador,Masculino,Temporal,7.49,1,Muerte
+222,60-65,No fumador,Masculino,Vida universal,5.06,1,Muerte
+223,76-80,No fumador,Masculino,Otro,23.32,0,Censura
+224,66-70,No fumador,Masculino,Otro,2.04,1,Muerte
+225,60-65,No fumador,Masculino,Temporal,14.32,1,Muerte
+226,60-65,No fumador,Masculino,Vida entera,30.73,1,Muerte
+227,60-65,No fumador,Masculino,Otro,19.99,1,Muerte
+228,60-65,No fumador,Masculino,Otro,24.94,1,Muerte
+229,71-75,No fumador,Masculino,Vida entera,17.53,1,Muerte
+230,60-65,No fumador,Masculino,Otro,23.94,0,Censura
+231,60-65,No fumador,Masculino,Temporal,1.15,1,Muerte
+232,60-65,No fumador,Masculino,Otro,13.3,1,Muerte
+233,60-65,No fumador,Femenino,Otro,18.35,1,Muerte
+234,60-65,No fumador,Femenino,Temporal,11.21,1,Muerte
+235,71-75,No fumador,Masculino,Temporal,2.32,1,Muerte
+236,60-65,Desconocido,Femenino,Otro,29.57,1,Muerte
+237,71-75,Fumador,Masculino,Vida universal,10.42,1,Muerte
+238,66-70,No fumador,Femenino,Otro,18.25,0,Censura
+239,60-65,Desconocido,Masculino,Vida entera,31.9,1,Muerte
+240,60-65,No fumador,Masculino,Temporal,4.99,1,Muerte
+241,60-65,No fumador,Femenino,Otro,9,1,Muerte
+242,66-70,No fumador,Femenino,Otro,19.42,1,Muerte
+243,60-65,No fumador,Masculino,Otro,18.5,1,Muerte
+244,60-65,No fumador,Masculino,Otro,4.32,1,Muerte
+245,81-85,No fumador,Masculino,Otro,8.83,1,Muerte
+246,60-65,No fumador,Masculino,Temporal,4.91,1,Muerte
+247,60-65,Desconocido,Masculino,Temporal,13.93,1,Muerte
+248,60-65,No fumador,Masculino,Otro,13.4,1,Muerte
+249,66-70,No fumador,Masculino,Vida universal,6.32,1,Muerte
+250,66-70,No fumador,Masculino,Otro,5.6,1,Muerte
+251,60-65,No fumador,Masculino,Temporal,32.54,1,Muerte
+252,60-65,No fumador,Masculino,Otro,15.77,0,Censura
+253,60-65,No fumador,Masculino,Otro,8.41,1,Muerte
+254,66-70,No fumador,Masculino,Otro,7.62,0,Censura
+255,60-65,No fumador,Femenino,Temporal,19.83,1,Muerte
+256,66-70,No fumador,Femenino,Otro,16.24,1,Muerte
+257,60-65,No fumador,Femenino,Vida universal,18.71,1,Muerte
+258,60-65,No fumador,Femenino,Temporal,7.29,1,Muerte
+259,66-70,No fumador,Masculino,Otro,18.92,1,Muerte
+260,60-65,No fumador,Masculino,Otro,23.21,0,Censura
+261,60-65,No fumador,Masculino,Temporal,5.66,1,Muerte
+262,60-65,No fumador,Masculino,Vida universal,7.41,1,Muerte
+263,60-65,No fumador,Femenino,Vida universal,16.64,1,Muerte
+264,71-75,No fumador,Masculino,Otro,10.99,1,Muerte
+265,60-65,No fumador,Masculino,Temporal,2.44,1,Muerte
+266,60-65,No fumador,Femenino,Otro,6.55,1,Muerte
+267,60-65,No fumador,Masculino,Otro,4.91,1,Muerte
+268,66-70,Desconocido,Masculino,Temporal,5.76,1,Muerte
+269,66-70,Desconocido,Masculino,Vida entera,8.43,1,Muerte
+270,66-70,Fumador,Masculino,Otro,4.65,1,Muerte
+271,60-65,No fumador,Femenino,Temporal,11.02,1,Muerte
+272,60-65,No fumador,Masculino,Temporal,13.82,1,Muerte
+273,60-65,Desconocido,Femenino,Vida entera,12.76,1,Muerte
+274,60-65,No fumador,Masculino,Otro,17.35,0,Censura
+275,60-65,No fumador,Masculino,Temporal,4.9,1,Muerte
+276,60-65,No fumador,Masculino,Vida universal,1.37,1,Muerte
+277,60-65,No fumador,Masculino,Vida entera,12.6,1,Muerte
+278,66-70,No fumador,Masculino,Temporal,4.63,1,Muerte
+279,60-65,No fumador,Masculino,Otro,34.3,0,Censura
+280,60-65,No fumador,Femenino,Otro,12.58,1,Muerte
+281,60-65,No fumador,Masculino,Temporal,15.92,1,Muerte
+282,60-65,No fumador,Femenino,Vida universal,7.88,1,Muerte
+283,66-70,No fumador,Masculino,Temporal,18.05,1,Muerte
+284,60-65,No fumador,Masculino,Temporal,12.28,1,Muerte
+285,60-65,No fumador,Masculino,Otro,35.74,1,Muerte
+286,60-65,No fumador,Masculino,Otro,22.52,1,Muerte
+287,60-65,No fumador,Masculino,Temporal,11.42,1,Muerte
+288,60-65,No fumador,Femenino,Vida universal,13.4,1,Muerte
+289,60-65,No fumador,Masculino,Otro,47.74,0,Censura
+290,60-65,No fumador,Masculino,Otro,16.59,1,Muerte
+291,60-65,No fumador,Masculino,Otro,12.84,0,Censura
+292,60-65,No fumador,Masculino,Otro,26.26,0,Censura
+293,66-70,No fumador,Masculino,Temporal,4.76,1,Muerte
+294,60-65,No fumador,Masculino,Vida entera,1.71,1,Muerte
+295,60-65,No fumador,Femenino,Otro,14.94,0,Censura
+296,60-65,No fumador,Femenino,Temporal,12.28,1,Muerte
+297,66-70,Desconocido,Femenino,Otro,19.63,1,Muerte
+298,60-65,No fumador,Femenino,Otro,35.56,1,Muerte
+299,71-75,No fumador,Masculino,Vida entera,11.01,1,Muerte
+300,71-75,No fumador,Masculino,Temporal,15.28,1,Muerte
+301,71-75,Desconocido,Masculino,Otro,19.68,1,Muerte
+302,60-65,No fumador,Masculino,Temporal,9.01,1,Muerte
+303,60-65,Desconocido,Masculino,Otro,24.38,0,Censura
+304,60-65,Desconocido,Masculino,Temporal,2.43,1,Muerte
+305,60-65,No fumador,Femenino,Temporal,8.72,1,Muerte
+306,66-70,No fumador,Masculino,Temporal,9.06,1,Muerte
+307,60-65,No fumador,Femenino,Temporal,18.16,1,Muerte
+308,60-65,No fumador,Femenino,Otro,14.15,1,Muerte
+309,66-70,Desconocido,Masculino,Vida universal,9.92,1,Muerte
+310,60-65,No fumador,Femenino,Otro,21.72,1,Muerte
+311,60-65,No fumador,Masculino,Otro,21.3,1,Muerte
+312,66-70,No fumador,Masculino,Temporal,0.84,1,Muerte
+313,60-65,No fumador,Masculino,Temporal,3.75,1,Muerte
+314,60-65,Desconocido,Masculino,Otro,1.45,1,Muerte
+315,76-80,No fumador,Masculino,Otro,4.93,1,Muerte
+316,60-65,No fumador,Femenino,Vida universal,10.61,1,Muerte
+317,66-70,Desconocido,Masculino,Otro,8.51,1,Muerte
+318,60-65,No fumador,Masculino,Otro,11.95,1,Muerte
+319,71-75,Fumador,Masculino,Temporal,4.89,1,Muerte
+320,60-65,Desconocido,Femenino,Temporal,46.36,1,Muerte
+321,60-65,No fumador,Femenino,Temporal,16.93,1,Muerte
+322,66-70,No fumador,Masculino,Temporal,21.63,1,Muerte
+323,60-65,Fumador,Masculino,Otro,6.25,1,Muerte
+324,60-65,No fumador,Masculino,Otro,22.38,1,Muerte
+325,66-70,No fumador,Masculino,Otro,10.43,1,Muerte
+326,66-70,No fumador,Masculino,Otro,7.16,1,Muerte
+327,66-70,No fumador,Masculino,Otro,8.33,1,Muerte
+328,60-65,No fumador,Masculino,Temporal,13.34,0,Censura
+329,60-65,No fumador,Masculino,Temporal,20.87,1,Muerte
+330,66-70,No fumador,Masculino,Temporal,25.57,1,Muerte
+331,60-65,Desconocido,Femenino,Temporal,14.12,1,Muerte
+332,60-65,No fumador,Masculino,Temporal,10.15,1,Muerte
+333,66-70,No fumador,Femenino,Otro,16.74,1,Muerte
+334,60-65,No fumador,Masculino,Otro,55.5,0,Censura
+335,60-65,No fumador,Masculino,Temporal,6.97,1,Muerte
+336,66-70,No fumador,Femenino,Otro,12.37,0,Censura
+337,60-65,No fumador,Femenino,Otro,2.33,0,Censura
+338,60-65,No fumador,Masculino,Temporal,20.48,0,Censura
+339,60-65,No fumador,Masculino,Otro,9.09,1,Muerte
+340,60-65,Desconocido,Femenino,Otro,11.13,1,Muerte
+341,66-70,No fumador,Femenino,Vida universal,16.73,1,Muerte
+342,60-65,No fumador,Masculino,Otro,7.4,1,Muerte
+343,60-65,Desconocido,Femenino,Temporal,9.68,1,Muerte
+344,60-65,No fumador,Femenino,Otro,37.58,1,Muerte
+345,60-65,No fumador,Masculino,Otro,12.09,1,Muerte
+346,60-65,No fumador,Masculino,Vida entera,12.89,0,Censura
+347,60-65,No fumador,Femenino,Otro,18.85,1,Muerte
+348,60-65,Desconocido,Femenino,Otro,23.47,0,Censura
+349,60-65,Fumador,Masculino,Otro,12.83,1,Muerte
+350,71-75,No fumador,Masculino,Otro,21.14,1,Muerte
+351,60-65,No fumador,Masculino,Otro,0.11,0,Censura
+352,60-65,No fumador,Masculino,Temporal,20.63,1,Muerte
+353,60-65,No fumador,Masculino,Otro,29.47,0,Censura
+354,66-70,No fumador,Femenino,Otro,37.35,0,Censura
+355,66-70,No fumador,Femenino,Temporal,18.61,0,Censura
+356,60-65,Fumador,Femenino,Otro,10.07,1,Muerte
+357,66-70,No fumador,Masculino,Otro,9.34,1,Muerte
+358,71-75,No fumador,Femenino,Temporal,2.48,1,Muerte
+359,60-65,No fumador,Masculino,Otro,14.42,0,Censura
+360,60-65,No fumador,Masculino,Vida universal,16.56,1,Muerte
+361,66-70,No fumador,Masculino,Vida entera,16.91,1,Muerte
+362,60-65,No fumador,Masculino,Vida entera,22.72,1,Muerte
+363,60-65,Desconocido,Femenino,Otro,13.55,1,Muerte
+364,66-70,No fumador,Masculino,Otro,20.26,1,Muerte
+365,60-65,No fumador,Masculino,Otro,14.77,1,Muerte
+366,71-75,Fumador,Femenino,Temporal,8.75,1,Muerte
+367,66-70,No fumador,Femenino,Temporal,7.28,1,Muerte
+368,60-65,No fumador,Masculino,Otro,17.21,1,Muerte
+369,60-65,No fumador,Masculino,Otro,17.54,1,Muerte
+370,60-65,No fumador,Masculino,Vida universal,11.54,1,Muerte
+371,60-65,No fumador,Femenino,Otro,10.06,1,Muerte
+372,60-65,No fumador,Masculino,Otro,47.82,1,Muerte
+373,60-65,No fumador,Masculino,Temporal,39.98,1,Muerte
+374,60-65,No fumador,Masculino,Vida universal,8.04,1,Muerte
+375,60-65,No fumador,Masculino,Otro,32.98,1,Muerte
+376,60-65,No fumador,Masculino,Temporal,15.08,1,Muerte
+377,66-70,No fumador,Femenino,Temporal,4.64,1,Muerte
+378,60-65,Fumador,Masculino,Temporal,9.01,1,Muerte
+379,60-65,Desconocido,Masculino,Temporal,27.57,1,Muerte
+380,60-65,No fumador,Masculino,Otro,12.7,0,Censura
+381,60-65,No fumador,Masculino,Temporal,9.29,1,Muerte
+382,71-75,No fumador,Femenino,Otro,27.78,0,Censura
+383,60-65,No fumador,Femenino,Otro,5.16,1,Muerte
+384,66-70,No fumador,Masculino,Temporal,2.06,1,Muerte
+385,60-65,No fumador,Masculino,Otro,15.22,1,Muerte
+386,60-65,No fumador,Masculino,Vida entera,24.48,1,Muerte
+387,66-70,No fumador,Femenino,Otro,1.95,1,Muerte
+388,60-65,No fumador,Masculino,Otro,24.48,1,Muerte
+389,60-65,No fumador,Masculino,Temporal,6.24,1,Muerte
+390,60-65,No fumador,Masculino,Otro,6.9,1,Muerte
+391,60-65,Desconocido,Masculino,Temporal,1.93,1,Muerte
+392,60-65,No fumador,Masculino,Temporal,8.13,1,Muerte
+393,60-65,Desconocido,Masculino,Otro,12.12,0,Censura
+394,60-65,No fumador,Masculino,Otro,6.35,1,Muerte
+395,60-65,No fumador,Masculino,Otro,26.64,0,Censura
+396,60-65,No fumador,Masculino,Temporal,10.92,1,Muerte
+397,66-70,No fumador,Masculino,Otro,16.5,0,Censura
+398,60-65,No fumador,Femenino,Otro,35.28,0,Censura
+399,60-65,Desconocido,Masculino,Otro,15.72,1,Muerte
+400,60-65,No fumador,Masculino,Otro,21.27,0,Censura
+401,71-75,No fumador,Femenino,Otro,18.38,1,Muerte
+402,60-65,No fumador,Femenino,Otro,36.48,0,Censura
+403,60-65,No fumador,Femenino,Otro,32.1,1,Muerte
+404,66-70,No fumador,Masculino,Otro,19.13,1,Muerte
+405,60-65,No fumador,Masculino,Vida entera,6.43,1,Muerte
+406,60-65,No fumador,Masculino,Temporal,3.18,1,Muerte
+407,81-85,No fumador,Femenino,Temporal,4.4,1,Muerte
+408,66-70,No fumador,Masculino,Otro,12.69,0,Censura
+409,60-65,No fumador,Masculino,Otro,40.28,1,Muerte
+410,76-80,No fumador,Femenino,Otro,26.32,0,Censura
+411,60-65,Desconocido,Masculino,Otro,8.38,1,Muerte
+412,60-65,No fumador,Masculino,Otro,31.97,1,Muerte
+413,60-65,No fumador,Masculino,Otro,19.37,1,Muerte
+414,76-80,No fumador,Masculino,Temporal,7.23,1,Muerte
+415,60-65,Desconocido,Masculino,Otro,12.94,1,Muerte
+416,66-70,No fumador,Masculino,Otro,20.52,0,Censura
+417,66-70,No fumador,Masculino,Otro,20.78,1,Muerte
+418,60-65,No fumador,Masculino,Temporal,7.36,1,Muerte
+419,76-80,No fumador,Masculino,Otro,13.67,1,Muerte
+420,71-75,No fumador,Masculino,Otro,16.41,1,Muerte
+421,71-75,No fumador,Femenino,Temporal,15.94,1,Muerte
+422,60-65,No fumador,Masculino,Temporal,8.68,1,Muerte
+423,66-70,No fumador,Masculino,Otro,29.05,1,Muerte
+424,66-70,No fumador,Femenino,Otro,25.05,0,Censura
+425,71-75,No fumador,Masculino,Vida entera,8.26,1,Muerte
+426,66-70,No fumador,Masculino,Otro,6.29,1,Muerte
+427,76-80,No fumador,Femenino,Temporal,3.34,1,Muerte
+428,71-75,No fumador,Masculino,Otro,19.27,1,Muerte
+429,60-65,No fumador,Masculino,Otro,9.42,1,Muerte
+430,60-65,No fumador,Masculino,Temporal,20.64,1,Muerte
+431,60-65,No fumador,Femenino,Vida universal,19.28,1,Muerte
+432,60-65,No fumador,Femenino,Temporal,8.74,1,Muerte
+433,71-75,No fumador,Femenino,Vida entera,20.78,1,Muerte
+434,60-65,No fumador,Masculino,Otro,20.95,1,Muerte
+435,60-65,No fumador,Masculino,Temporal,5.26,1,Muerte
+436,60-65,No fumador,Masculino,Temporal,10.55,1,Muerte
+437,60-65,No fumador,Femenino,Otro,37.77,0,Censura
+438,60-65,No fumador,Masculino,Otro,15.25,0,Censura
+439,60-65,No fumador,Masculino,Temporal,8,1,Muerte
+440,60-65,No fumador,Femenino,Otro,42.05,1,Muerte
+441,60-65,No fumador,Masculino,Vida entera,9.3,1,Muerte
+442,60-65,Desconocido,Femenino,Otro,13.11,0,Censura
+443,60-65,No fumador,Masculino,Otro,24.41,0,Censura
+444,66-70,No fumador,Masculino,Temporal,0.11,1,Muerte
+445,60-65,Desconocido,Femenino,Otro,11.33,0,Censura
+446,71-75,Desconocido,Masculino,Otro,7.03,1,Muerte
+447,60-65,No fumador,Masculino,Otro,6.96,1,Muerte
+448,60-65,No fumador,Masculino,Otro,23.11,0,Censura
+449,60-65,No fumador,Masculino,Otro,2.83,1,Muerte
+450,60-65,No fumador,Masculino,Otro,7.99,1,Muerte
+451,60-65,No fumador,Masculino,Otro,32.61,1,Muerte
+452,60-65,No fumador,Masculino,Otro,12.56,1,Muerte
+453,60-65,No fumador,Masculino,Otro,1.53,1,Muerte
+454,60-65,Fumador,Masculino,Temporal,11.13,1,Muerte
+455,60-65,No fumador,Masculino,Otro,26.11,0,Censura
+456,60-65,No fumador,Masculino,Otro,17.84,1,Muerte
+457,66-70,No fumador,Femenino,Temporal,3.3,1,Muerte
+458,60-65,No fumador,Masculino,Otro,5.34,1,Muerte
+459,60-65,Desconocido,Femenino,Otro,21.11,1,Muerte
+460,60-65,No fumador,Femenino,Otro,35.02,1,Muerte
+461,60-65,No fumador,Femenino,Otro,16.59,0,Censura
+462,60-65,No fumador,Masculino,Otro,21.75,1,Muerte
+463,60-65,Fumador,Femenino,Otro,37.33,1,Muerte
+464,60-65,No fumador,Femenino,Otro,1.82,1,Muerte
+465,60-65,No fumador,Masculino,Temporal,0.87,1,Muerte
+466,66-70,Desconocido,Femenino,Otro,7.54,1,Muerte
+467,60-65,No fumador,Femenino,Otro,33.59,1,Muerte
+468,66-70,No fumador,Masculino,Otro,15.8,1,Muerte
+469,60-65,No fumador,Femenino,Temporal,8.04,1,Muerte
+470,60-65,Desconocido,Masculino,Temporal,6.6,1,Muerte
+471,60-65,No fumador,Femenino,Temporal,2.64,1,Muerte
+472,66-70,No fumador,Masculino,Temporal,12.18,1,Muerte
+473,60-65,No fumador,Masculino,Otro,6.15,1,Muerte
+474,60-65,No fumador,Masculino,Otro,12.48,1,Muerte
+475,60-65,No fumador,Masculino,Otro,25.05,0,Censura
+476,60-65,No fumador,Femenino,Temporal,6.87,1,Muerte
+477,60-65,No fumador,Masculino,Vida universal,15.27,0,Censura
+478,60-65,No fumador,Masculino,Otro,27.13,0,Censura
+479,60-65,No fumador,Femenino,Temporal,6.06,1,Muerte
+480,60-65,No fumador,Femenino,Vida entera,30.35,0,Censura
+481,60-65,Desconocido,Femenino,Vida universal,8.36,1,Muerte
+482,60-65,No fumador,Masculino,Otro,12.37,1,Muerte
+483,66-70,No fumador,Masculino,Otro,4.51,1,Muerte
+484,66-70,No fumador,Masculino,Otro,3.49,1,Muerte
+485,66-70,No fumador,Femenino,Otro,18.9,1,Muerte
+486,60-65,No fumador,Femenino,Otro,8.69,1,Muerte
+487,60-65,No fumador,Masculino,Otro,14.92,1,Muerte
+488,60-65,No fumador,Masculino,Otro,7.89,0,Censura
+489,60-65,No fumador,Femenino,Otro,14.42,1,Muerte
+490,60-65,No fumador,Masculino,Otro,7.81,1,Muerte
+491,60-65,No fumador,Masculino,Otro,12.91,0,Censura
+492,66-70,No fumador,Femenino,Otro,0.71,1,Muerte
+493,66-70,No fumador,Femenino,Temporal,25.9,1,Muerte
+494,60-65,No fumador,Femenino,Otro,17.79,1,Muerte
+495,66-70,No fumador,Masculino,Temporal,2.05,1,Muerte
+496,60-65,No fumador,Femenino,Temporal,1.67,0,Censura
+497,60-65,No fumador,Masculino,Vida entera,11.16,1,Muerte
+498,60-65,No fumador,Masculino,Temporal,18.97,1,Muerte
+499,71-75,No fumador,Masculino,Otro,11.96,1,Muerte
+500,66-70,No fumador,Masculino,Otro,18.47,1,Muerte
+501,60-65,No fumador,Masculino,Otro,24.58,1,Muerte
+502,60-65,Fumador,Masculino,Otro,1.97,1,Muerte
+503,60-65,No fumador,Femenino,Otro,9.78,1,Muerte
+504,66-70,No fumador,Femenino,Otro,16.1,1,Muerte
+505,66-70,No fumador,Masculino,Temporal,12.89,1,Muerte
+506,60-65,No fumador,Masculino,Temporal,5.62,1,Muerte
+507,60-65,No fumador,Masculino,Temporal,14.22,1,Muerte
+508,60-65,No fumador,Femenino,Otro,16.96,1,Muerte
+509,60-65,No fumador,Masculino,Temporal,3.13,1,Muerte
+510,60-65,No fumador,Femenino,Temporal,2.78,1,Muerte
+511,60-65,No fumador,Masculino,Temporal,15.06,1,Muerte
+512,66-70,No fumador,Masculino,Otro,34.75,1,Muerte
+513,60-65,No fumador,Masculino,Otro,11.21,1,Muerte
+514,60-65,No fumador,Masculino,Otro,13.02,1,Muerte
+515,60-65,No fumador,Masculino,Otro,27.62,1,Muerte
+516,60-65,Desconocido,Masculino,Vida universal,8.95,1,Muerte
+517,60-65,Desconocido,Masculino,Otro,11.85,1,Muerte
+518,71-75,Fumador,Masculino,Otro,5.36,1,Muerte
+519,60-65,No fumador,Masculino,Otro,23.31,1,Muerte
+520,60-65,No fumador,Masculino,Otro,17.34,1,Muerte
+521,76-80,No fumador,Femenino,Temporal,26.89,1,Muerte
+522,60-65,Fumador,Femenino,Temporal,34.3,1,Muerte
+523,60-65,Fumador,Masculino,Otro,25.47,1,Muerte
+524,60-65,Desconocido,Femenino,Otro,26.2,1,Muerte
+525,60-65,Desconocido,Femenino,Vida entera,18.22,0,Censura
+526,66-70,No fumador,Femenino,Otro,26.11,1,Muerte
+527,71-75,Fumador,Masculino,Otro,4.56,1,Muerte
+528,71-75,No fumador,Masculino,Temporal,14.02,1,Muerte
+529,60-65,No fumador,Masculino,Temporal,13.91,1,Muerte
+530,60-65,No fumador,Femenino,Vida entera,18.12,1,Muerte
+531,66-70,Desconocido,Masculino,Otro,6.72,1,Muerte
+532,60-65,No fumador,Masculino,Temporal,25.48,1,Muerte
+533,76-80,No fumador,Masculino,Otro,22.26,1,Muerte
+534,66-70,No fumador,Femenino,Temporal,7.09,1,Muerte
+535,60-65,No fumador,Femenino,Otro,30.45,1,Muerte
+536,60-65,No fumador,Masculino,Temporal,12.93,1,Muerte
+537,60-65,No fumador,Masculino,Temporal,25.61,0,Censura
+538,60-65,No fumador,Masculino,Otro,15.38,1,Muerte
+539,66-70,No fumador,Masculino,Vida universal,10.01,1,Muerte
+540,71-75,No fumador,Masculino,Vida entera,5.19,1,Muerte
+541,60-65,No fumador,Masculino,Otro,15.67,1,Muerte
+542,66-70,Fumador,Masculino,Otro,9.07,1,Muerte
+543,60-65,No fumador,Femenino,Otro,10.77,1,Muerte
+544,60-65,No fumador,Masculino,Temporal,35.97,0,Censura
+545,66-70,No fumador,Femenino,Otro,15.59,0,Censura
+546,60-65,No fumador,Femenino,Temporal,12.99,1,Muerte
+547,66-70,No fumador,Femenino,Otro,14.93,1,Muerte
+548,66-70,Fumador,Femenino,Vida universal,10.37,1,Muerte
+549,60-65,No fumador,Masculino,Otro,12.63,1,Muerte
+550,66-70,No fumador,Masculino,Otro,21.08,1,Muerte
+551,66-70,No fumador,Masculino,Otro,16.82,1,Muerte
+552,60-65,No fumador,Masculino,Otro,1.54,1,Muerte
+553,60-65,No fumador,Femenino,Otro,31.93,0,Censura
+554,60-65,No fumador,Masculino,Otro,12.67,0,Censura
+555,60-65,Desconocido,Femenino,Temporal,18.05,0,Censura
+556,60-65,No fumador,Masculino,Temporal,2.91,1,Muerte
+557,60-65,No fumador,Masculino,Otro,12.29,1,Muerte
+558,66-70,No fumador,Femenino,Otro,34.68,0,Censura
+559,60-65,Fumador,Masculino,Otro,2.21,1,Muerte
+560,60-65,No fumador,Masculino,Temporal,5.34,1,Muerte
+561,60-65,No fumador,Masculino,Otro,29.29,0,Censura
+562,60-65,No fumador,Masculino,Vida universal,10.66,1,Muerte
+563,60-65,No fumador,Femenino,Vida entera,23.52,0,Censura
+564,60-65,No fumador,Femenino,Temporal,11.76,0,Censura
+565,60-65,Desconocido,Masculino,Temporal,10.09,1,Muerte
+566,60-65,Fumador,Femenino,Otro,23.53,1,Muerte
+567,60-65,Desconocido,Masculino,Otro,0.33,1,Muerte
+568,60-65,No fumador,Femenino,Temporal,10.34,0,Censura
+569,60-65,No fumador,Masculino,Temporal,17.59,1,Muerte
+570,60-65,No fumador,Femenino,Otro,34.17,0,Censura
+571,60-65,Desconocido,Masculino,Otro,9.95,1,Muerte
+572,60-65,No fumador,Masculino,Otro,6.31,1,Muerte
+573,60-65,No fumador,Femenino,Otro,28.81,1,Muerte
+574,76-80,Desconocido,Masculino,Temporal,7.59,1,Muerte
+575,66-70,No fumador,Masculino,Otro,2.09,1,Muerte
+576,60-65,No fumador,Masculino,Temporal,29.92,0,Censura
+577,66-70,No fumador,Masculino,Otro,17.78,0,Censura
+578,66-70,No fumador,Femenino,Temporal,4.29,1,Muerte
+579,60-65,Desconocido,Femenino,Temporal,16.52,1,Muerte
+580,66-70,No fumador,Masculino,Temporal,13.05,1,Muerte
+581,60-65,No fumador,Masculino,Otro,0.93,1,Muerte
+582,60-65,No fumador,Masculino,Otro,20.68,1,Muerte
+583,66-70,Desconocido,Masculino,Otro,24.78,1,Muerte
+584,66-70,No fumador,Femenino,Otro,36.48,1,Muerte
+585,60-65,No fumador,Femenino,Vida entera,18.95,1,Muerte
+586,66-70,No fumador,Masculino,Temporal,15.96,1,Muerte
+587,60-65,No fumador,Femenino,Temporal,17.98,1,Muerte
+588,71-75,No fumador,Masculino,Otro,17.89,1,Muerte
+589,66-70,No fumador,Masculino,Otro,36.26,1,Muerte
+590,60-65,Fumador,Masculino,Vida universal,16.02,1,Muerte
+591,71-75,No fumador,Masculino,Otro,7.4,1,Muerte
+592,60-65,No fumador,Masculino,Otro,12.43,1,Muerte
+593,60-65,Desconocido,Femenino,Vida entera,32.69,1,Muerte
+594,60-65,Desconocido,Masculino,Temporal,1.47,1,Muerte
+595,60-65,No fumador,Masculino,Otro,5.91,1,Muerte
+596,60-65,No fumador,Femenino,Otro,15.7,0,Censura
+597,60-65,No fumador,Femenino,Otro,19.53,1,Muerte
+598,60-65,Desconocido,Masculino,Otro,5.81,1,Muerte
+599,60-65,No fumador,Masculino,Temporal,11.03,1,Muerte
+600,66-70,No fumador,Femenino,Vida universal,6.74,1,Muerte
+601,60-65,No fumador,Masculino,Otro,2.84,1,Muerte
+602,60-65,No fumador,Masculino,Vida entera,27.67,1,Muerte
+603,60-65,No fumador,Masculino,Otro,26.28,1,Muerte
+604,60-65,No fumador,Masculino,Temporal,7.28,1,Muerte
+605,66-70,No fumador,Masculino,Otro,26.05,0,Censura
+606,60-65,No fumador,Masculino,Otro,22.39,1,Muerte
+607,66-70,No fumador,Femenino,Otro,14.19,1,Muerte
+608,60-65,No fumador,Masculino,Temporal,4.04,1,Muerte
+609,60-65,Desconocido,Masculino,Temporal,9.56,1,Muerte
+610,60-65,No fumador,Masculino,Otro,12.49,1,Muerte
+611,60-65,No fumador,Masculino,Temporal,14.09,1,Muerte
+612,66-70,Desconocido,Masculino,Otro,41.64,1,Muerte
+613,71-75,Desconocido,Femenino,Temporal,11.69,1,Muerte
+614,60-65,No fumador,Masculino,Otro,15.45,1,Muerte
+615,60-65,No fumador,Masculino,Otro,23.5,0,Censura
+616,60-65,No fumador,Masculino,Otro,0.96,0,Censura
+617,66-70,No fumador,Masculino,Vida universal,2.82,1,Muerte
+618,60-65,No fumador,Femenino,Temporal,11.34,1,Muerte
+619,60-65,No fumador,Masculino,Temporal,17.49,1,Muerte
+620,60-65,No fumador,Masculino,Otro,19.39,1,Muerte
+621,71-75,No fumador,Masculino,Otro,6.81,1,Muerte
+622,66-70,No fumador,Masculino,Otro,22.98,0,Censura
+623,66-70,Fumador,Masculino,Otro,9.37,1,Muerte
+624,60-65,No fumador,Femenino,Otro,24.31,1,Muerte
+625,76-80,No fumador,Masculino,Vida universal,6.76,1,Muerte
+626,60-65,No fumador,Masculino,Temporal,24.99,1,Muerte
+627,60-65,No fumador,Masculino,Otro,22.15,0,Censura
+628,66-70,Desconocido,Femenino,Otro,18.52,0,Censura
+629,60-65,Desconocido,Masculino,Temporal,15.58,1,Muerte
+630,76-80,No fumador,Femenino,Temporal,8.88,1,Muerte
+631,66-70,Fumador,Femenino,Vida entera,21.73,0,Censura
+632,66-70,No fumador,Masculino,Vida entera,24.08,1,Muerte
+633,66-70,No fumador,Masculino,Otro,18.81,1,Muerte
+634,60-65,No fumador,Masculino,Temporal,9.81,1,Muerte
+635,71-75,No fumador,Masculino,Temporal,6.13,1,Muerte
+636,66-70,No fumador,Masculino,Otro,10.63,1,Muerte
+637,66-70,No fumador,Masculino,Otro,20.79,1,Muerte
+638,60-65,No fumador,Masculino,Vida entera,16.52,1,Muerte
+639,60-65,No fumador,Femenino,Otro,14.82,1,Muerte
+640,71-75,No fumador,Masculino,Otro,2.22,1,Muerte
+641,66-70,No fumador,Femenino,Otro,21.9,0,Censura
+642,66-70,No fumador,Masculino,Temporal,12.87,1,Muerte
+643,60-65,Desconocido,Femenino,Temporal,15.07,1,Muerte
+644,66-70,No fumador,Masculino,Otro,11.14,1,Muerte
+645,60-65,No fumador,Masculino,Otro,13.29,0,Censura
+646,66-70,No fumador,Masculino,Vida entera,4.64,1,Muerte
+647,60-65,Desconocido,Femenino,Vida entera,10.04,1,Muerte
+648,60-65,No fumador,Masculino,Vida entera,28.41,1,Muerte
+649,60-65,Desconocido,Masculino,Otro,2.12,1,Muerte
+650,60-65,No fumador,Masculino,Otro,26.62,1,Muerte
+651,60-65,Fumador,Masculino,Otro,13.62,1,Muerte
+652,71-75,No fumador,Femenino,Temporal,1.06,1,Muerte
+653,60-65,No fumador,Femenino,Otro,22.53,1,Muerte
+654,71-75,Desconocido,Masculino,Otro,1.18,0,Censura
+655,60-65,No fumador,Masculino,Otro,5.49,1,Muerte
+656,60-65,No fumador,Masculino,Otro,22.73,0,Censura
+657,60-65,Fumador,Femenino,Otro,13.98,0,Censura
+658,60-65,No fumador,Masculino,Temporal,7.29,1,Muerte
+659,66-70,Fumador,Masculino,Otro,12.47,1,Muerte
+660,60-65,No fumador,Masculino,Otro,23.12,1,Muerte
+661,60-65,No fumador,Femenino,Temporal,23.78,0,Censura
+662,60-65,No fumador,Masculino,Otro,15.91,1,Muerte
+663,60-65,Desconocido,Masculino,Temporal,8.84,1,Muerte
+664,60-65,No fumador,Femenino,Otro,15.38,1,Muerte
+665,66-70,No fumador,Masculino,Vida entera,7.38,1,Muerte
+666,71-75,Fumador,Femenino,Otro,9.33,1,Muerte
+667,60-65,No fumador,Femenino,Otro,13.57,1,Muerte
+668,60-65,No fumador,Femenino,Otro,19.69,0,Censura
+669,66-70,No fumador,Masculino,Vida universal,7.28,1,Muerte
+670,60-65,Desconocido,Masculino,Temporal,7.57,1,Muerte
+671,66-70,Desconocido,Masculino,Otro,21.83,0,Censura
+672,60-65,No fumador,Femenino,Otro,5.71,1,Muerte
+673,60-65,No fumador,Masculino,Otro,3.01,0,Censura
+674,66-70,No fumador,Masculino,Temporal,6.96,1,Muerte
+675,60-65,Desconocido,Femenino,Otro,10.96,1,Muerte
+676,66-70,No fumador,Masculino,Temporal,6.51,1,Muerte
+677,60-65,Desconocido,Masculino,Otro,2.04,0,Censura
+678,60-65,No fumador,Masculino,Vida universal,17.29,1,Muerte
+679,60-65,No fumador,Femenino,Vida universal,24.25,1,Muerte
+680,66-70,No fumador,Masculino,Temporal,8.68,1,Muerte
+681,60-65,No fumador,Masculino,Otro,38.32,1,Muerte
+682,60-65,No fumador,Masculino,Otro,3.57,1,Muerte
+683,60-65,Desconocido,Masculino,Otro,27.51,0,Censura
+684,60-65,No fumador,Femenino,Otro,17.81,0,Censura
+685,60-65,No fumador,Masculino,Otro,16.02,1,Muerte
+686,66-70,No fumador,Masculino,Temporal,9.95,1,Muerte
+687,60-65,No fumador,Masculino,Otro,28.75,0,Censura
+688,60-65,Desconocido,Masculino,Otro,17.25,1,Muerte
+689,60-65,No fumador,Femenino,Otro,28.32,1,Muerte
+690,60-65,Desconocido,Masculino,Otro,15.85,0,Censura
+691,60-65,No fumador,Femenino,Otro,14.54,1,Muerte
+692,60-65,No fumador,Masculino,Vida entera,11.89,1,Muerte
+693,66-70,No fumador,Masculino,Otro,8.81,1,Muerte
+694,60-65,No fumador,Masculino,Otro,37.4,0,Censura
+695,60-65,No fumador,Femenino,Vida universal,5.5,1,Muerte
+696,66-70,Desconocido,Masculino,Otro,10.93,1,Muerte
+697,66-70,No fumador,Masculino,Otro,9.17,1,Muerte
+698,60-65,No fumador,Femenino,Temporal,7.95,1,Muerte
+699,66-70,No fumador,Masculino,Temporal,4.56,1,Muerte
+700,60-65,No fumador,Femenino,Otro,3.22,1,Muerte
+701,66-70,No fumador,Masculino,Otro,16.25,1,Muerte
+702,60-65,No fumador,Femenino,Temporal,13.6,1,Muerte
+703,60-65,No fumador,Femenino,Vida entera,43.02,1,Muerte
+704,60-65,No fumador,Masculino,Otro,8.28,1,Muerte
+705,60-65,No fumador,Masculino,Otro,20.75,1,Muerte
+706,71-75,No fumador,Femenino,Vida universal,3.38,1,Muerte
+707,66-70,No fumador,Masculino,Otro,10.59,1,Muerte
+708,60-65,No fumador,Masculino,Otro,8.86,1,Muerte
+709,60-65,No fumador,Femenino,Temporal,9.87,1,Muerte
+710,60-65,No fumador,Masculino,Otro,19.66,1,Muerte
+711,66-70,No fumador,Masculino,Otro,2.4,0,Censura
+712,60-65,No fumador,Masculino,Otro,11.04,1,Muerte
+713,60-65,No fumador,Femenino,Otro,14.3,1,Muerte
+714,66-70,No fumador,Masculino,Otro,5.62,1,Muerte
+715,71-75,No fumador,Masculino,Temporal,1.2,1,Muerte
+716,60-65,Fumador,Masculino,Otro,15.66,0,Censura
+717,66-70,No fumador,Femenino,Temporal,26.56,1,Muerte
+718,66-70,No fumador,Masculino,Otro,23.47,1,Muerte
+719,60-65,No fumador,Masculino,Otro,46.86,1,Muerte
+720,60-65,No fumador,Masculino,Temporal,5.14,0,Censura
+721,60-65,No fumador,Femenino,Temporal,3.34,1,Muerte
+722,60-65,No fumador,Masculino,Temporal,8.92,1,Muerte
+723,60-65,No fumador,Masculino,Vida universal,3.85,1,Muerte
+724,66-70,No fumador,Masculino,Otro,2.95,1,Muerte
+725,60-65,No fumador,Masculino,Otro,22.74,1,Muerte
+726,60-65,Fumador,Masculino,Otro,26.56,1,Muerte
+727,66-70,No fumador,Masculino,Otro,9.37,1,Muerte
+728,66-70,No fumador,Masculino,Temporal,6.78,0,Censura
+729,66-70,No fumador,Masculino,Otro,9.3,1,Muerte
+730,81-85,Desconocido,Masculino,Otro,5.03,1,Muerte
+731,60-65,Desconocido,Masculino,Otro,27.35,1,Muerte
+732,60-65,Desconocido,Masculino,Otro,9.19,1,Muerte
+733,60-65,No fumador,Masculino,Otro,25.08,0,Censura
+734,60-65,No fumador,Femenino,Otro,18.81,1,Muerte
+735,71-75,No fumador,Masculino,Otro,8.78,1,Muerte
+736,60-65,No fumador,Masculino,Otro,24.16,0,Censura
+737,60-65,No fumador,Masculino,Temporal,12.2,1,Muerte
+738,60-65,Desconocido,Femenino,Vida entera,30.44,1,Muerte
+739,60-65,No fumador,Masculino,Temporal,26.76,1,Muerte
+740,60-65,No fumador,Masculino,Temporal,12.51,0,Censura
+741,66-70,No fumador,Masculino,Otro,12.54,0,Censura
+742,60-65,Desconocido,Femenino,Vida universal,3.6,1,Muerte
+743,60-65,No fumador,Masculino,Temporal,29.12,1,Muerte
+744,60-65,No fumador,Femenino,Temporal,18.46,1,Muerte
+745,66-70,No fumador,Masculino,Otro,14.36,1,Muerte
+746,60-65,No fumador,Femenino,Otro,13.36,0,Censura
+747,60-65,No fumador,Masculino,Otro,10.79,1,Muerte
+748,60-65,No fumador,Masculino,Temporal,3.4,1,Muerte
+749,60-65,No fumador,Masculino,Otro,26.27,1,Muerte
+750,60-65,No fumador,Femenino,Otro,24.84,0,Censura
+751,60-65,Desconocido,Masculino,Otro,9.09,1,Muerte
+752,60-65,No fumador,Masculino,Otro,12.33,0,Censura
+753,60-65,No fumador,Masculino,Temporal,9.87,1,Muerte
+754,60-65,No fumador,Masculino,Otro,25.6,0,Censura
+755,60-65,No fumador,Femenino,Otro,22.69,0,Censura
+756,60-65,No fumador,Femenino,Temporal,30.27,1,Muerte
+757,60-65,No fumador,Masculino,Temporal,3.47,1,Muerte
+758,66-70,No fumador,Femenino,Otro,39.27,0,Censura
+759,66-70,No fumador,Masculino,Otro,15.34,1,Muerte
+760,60-65,No fumador,Masculino,Vida entera,45.44,1,Muerte
+761,60-65,No fumador,Masculino,Temporal,16.71,1,Muerte
+762,66-70,Desconocido,Masculino,Otro,12.5,1,Muerte
+763,60-65,No fumador,Femenino,Otro,15.11,0,Censura
+764,71-75,No fumador,Masculino,Otro,13.87,0,Censura
+765,60-65,No fumador,Femenino,Otro,4.65,1,Muerte
+766,66-70,No fumador,Masculino,Otro,10,1,Muerte
+767,71-75,No fumador,Masculino,Otro,14.04,1,Muerte
+768,66-70,No fumador,Masculino,Vida universal,5.61,1,Muerte
+769,60-65,No fumador,Masculino,Otro,17.74,0,Censura
+770,60-65,No fumador,Masculino,Temporal,19.26,1,Muerte
+771,60-65,No fumador,Masculino,Otro,13.87,1,Muerte
+772,60-65,Desconocido,Masculino,Otro,29.41,1,Muerte
+773,60-65,No fumador,Masculino,Otro,29.27,1,Muerte
+774,60-65,No fumador,Masculino,Vida universal,6.09,1,Muerte
+775,60-65,No fumador,Masculino,Vida entera,1.66,1,Muerte
+776,71-75,No fumador,Masculino,Temporal,4.28,1,Muerte
+777,60-65,No fumador,Masculino,Otro,38.98,0,Censura
+778,60-65,No fumador,Masculino,Otro,22.9,0,Censura
+779,60-65,No fumador,Masculino,Otro,31.85,0,Censura
+780,60-65,Fumador,Masculino,Otro,14.77,1,Muerte
+781,60-65,No fumador,Masculino,Temporal,14.94,1,Muerte
+782,60-65,No fumador,Masculino,Temporal,1.59,1,Muerte
+783,71-75,No fumador,Femenino,Otro,15.69,1,Muerte
+784,60-65,No fumador,Masculino,Otro,14.71,1,Muerte
+785,60-65,No fumador,Femenino,Otro,18.5,1,Muerte
+786,60-65,Desconocido,Masculino,Otro,4.55,1,Muerte
+787,60-65,No fumador,Masculino,Temporal,11.95,1,Muerte
+788,60-65,Desconocido,Femenino,Otro,4.44,1,Muerte
+789,66-70,No fumador,Masculino,Vida universal,2.75,1,Muerte
+790,60-65,No fumador,Masculino,Temporal,1.27,0,Censura
+791,60-65,Desconocido,Masculino,Otro,19.52,0,Censura
+792,60-65,No fumador,Masculino,Vida entera,16.8,1,Muerte
+793,66-70,No fumador,Femenino,Temporal,22.52,1,Muerte
+794,66-70,Desconocido,Femenino,Vida universal,6.77,1,Muerte
+795,60-65,No fumador,Masculino,Temporal,3.17,1,Muerte
+796,60-65,Fumador,Masculino,Otro,17.71,0,Censura
+797,60-65,No fumador,Masculino,Otro,5.08,1,Muerte
+798,60-65,No fumador,Masculino,Otro,15.75,1,Muerte
+799,60-65,No fumador,Masculino,Temporal,14.95,0,Censura
+800,60-65,No fumador,Masculino,Temporal,28.23,1,Muerte
+801,60-65,No fumador,Masculino,Otro,9.93,1,Muerte
+802,60-65,No fumador,Femenino,Otro,19.18,0,Censura
+803,66-70,No fumador,Masculino,Vida entera,13.97,1,Muerte
+804,60-65,Desconocido,Femenino,Otro,21.76,1,Muerte
+805,60-65,Fumador,Masculino,Otro,2.58,1,Muerte
+806,60-65,No fumador,Masculino,Temporal,9.98,1,Muerte
+807,60-65,Fumador,Masculino,Temporal,2.15,1,Muerte
+808,60-65,No fumador,Masculino,Otro,36.08,1,Muerte
+809,60-65,No fumador,Masculino,Otro,4.14,1,Muerte
+810,60-65,No fumador,Femenino,Otro,25.97,0,Censura
+811,60-65,No fumador,Femenino,Temporal,7.63,1,Muerte
+812,66-70,Desconocido,Femenino,Temporal,7.99,1,Muerte
+813,60-65,Desconocido,Masculino,Vida entera,36.38,0,Censura
+814,66-70,No fumador,Masculino,Otro,8.11,1,Muerte
+815,66-70,No fumador,Femenino,Temporal,37.85,1,Muerte
+816,66-70,Fumador,Masculino,Otro,13.3,1,Muerte
+817,66-70,Desconocido,Femenino,Temporal,2.53,1,Muerte
+818,66-70,No fumador,Femenino,Temporal,10.79,1,Muerte
+819,60-65,No fumador,Masculino,Vida universal,24.22,1,Muerte
+820,60-65,No fumador,Masculino,Otro,31.02,1,Muerte
+821,60-65,Desconocido,Masculino,Otro,12.39,1,Muerte
+822,60-65,Desconocido,Femenino,Otro,28.06,0,Censura
+823,60-65,No fumador,Masculino,Temporal,19.7,1,Muerte
+824,71-75,No fumador,Masculino,Otro,15.27,1,Muerte
+825,60-65,Fumador,Masculino,Otro,3.81,1,Muerte
+826,66-70,No fumador,Masculino,Otro,15.38,1,Muerte
+827,66-70,No fumador,Masculino,Otro,39.27,0,Censura
+828,60-65,No fumador,Masculino,Temporal,0.78,0,Censura
+829,66-70,No fumador,Masculino,Otro,25.09,1,Muerte
+830,60-65,No fumador,Masculino,Otro,37.86,0,Censura
+831,60-65,No fumador,Femenino,Temporal,22.96,1,Muerte
+832,60-65,No fumador,Masculino,Otro,9.38,1,Muerte
+833,60-65,No fumador,Femenino,Otro,27.94,0,Censura
+834,60-65,No fumador,Masculino,Otro,9.4,1,Muerte
+835,60-65,No fumador,Masculino,Otro,17.22,1,Muerte
+836,60-65,No fumador,Masculino,Otro,31.9,1,Muerte
+837,60-65,No fumador,Femenino,Otro,25.12,1,Muerte
+838,66-70,Fumador,Masculino,Otro,30.93,1,Muerte
+839,60-65,No fumador,Masculino,Otro,6.76,1,Muerte
+840,60-65,No fumador,Masculino,Temporal,2.34,1,Muerte
+841,66-70,Fumador,Masculino,Otro,4.3,1,Muerte
+842,66-70,No fumador,Masculino,Otro,17.31,1,Muerte
+843,60-65,Desconocido,Femenino,Otro,37.02,1,Muerte
+844,60-65,No fumador,Femenino,Temporal,6.66,1,Muerte
+845,60-65,No fumador,Masculino,Temporal,24.59,0,Censura
+846,60-65,No fumador,Masculino,Otro,21.34,0,Censura
+847,66-70,No fumador,Masculino,Temporal,10.57,1,Muerte
+848,60-65,No fumador,Masculino,Temporal,19.52,1,Muerte
+849,60-65,No fumador,Masculino,Otro,12.98,1,Muerte
+850,60-65,Desconocido,Femenino,Temporal,11.84,1,Muerte
+851,60-65,No fumador,Masculino,Vida universal,5.03,1,Muerte
+852,66-70,No fumador,Masculino,Temporal,11.28,1,Muerte
+853,66-70,Desconocido,Masculino,Otro,1.66,1,Muerte
+854,71-75,No fumador,Masculino,Otro,1.31,1,Muerte
+855,60-65,No fumador,Femenino,Otro,40.85,1,Muerte
+856,60-65,No fumador,Femenino,Otro,31.6,1,Muerte
+857,60-65,No fumador,Masculino,Otro,45.01,0,Censura
+858,60-65,No fumador,Masculino,Vida universal,13.4,1,Muerte
+859,60-65,No fumador,Masculino,Temporal,12.72,1,Muerte
+860,81-85,No fumador,Femenino,Otro,14.19,1,Muerte
+861,60-65,No fumador,Masculino,Otro,10.3,1,Muerte
+862,60-65,No fumador,Femenino,Otro,18.51,1,Muerte
+863,66-70,No fumador,Masculino,Otro,18.05,1,Muerte
+864,60-65,No fumador,Masculino,Otro,36.97,1,Muerte
+865,60-65,No fumador,Femenino,Otro,42.62,0,Censura
+866,60-65,No fumador,Masculino,Otro,22.76,1,Muerte
+867,60-65,No fumador,Masculino,Otro,20.44,0,Censura
+868,60-65,No fumador,Masculino,Temporal,14.28,1,Muerte
+869,60-65,No fumador,Femenino,Otro,4.49,1,Muerte
+870,60-65,No fumador,Masculino,Otro,3.32,1,Muerte
+871,60-65,Fumador,Masculino,Otro,11.81,1,Muerte
+872,60-65,No fumador,Masculino,Otro,28.21,0,Censura
+873,60-65,No fumador,Masculino,Otro,21.81,1,Muerte
+874,60-65,No fumador,Masculino,Temporal,3.54,1,Muerte
+875,60-65,Desconocido,Masculino,Otro,29.64,1,Muerte
+876,60-65,No fumador,Masculino,Vida entera,29.29,0,Censura
+877,66-70,No fumador,Masculino,Otro,20.28,0,Censura
+878,60-65,No fumador,Masculino,Otro,28.3,1,Muerte
+879,60-65,No fumador,Masculino,Otro,18.42,0,Censura
+880,60-65,No fumador,Femenino,Temporal,29.01,1,Muerte
+881,60-65,Fumador,Masculino,Otro,31.19,1,Muerte
+882,60-65,No fumador,Masculino,Otro,14.43,0,Censura
+883,66-70,No fumador,Masculino,Otro,3.66,1,Muerte
+884,60-65,Desconocido,Femenino,Otro,16.25,0,Censura
+885,60-65,No fumador,Femenino,Temporal,22.56,1,Muerte
+886,66-70,No fumador,Femenino,Temporal,3.23,1,Muerte
+887,60-65,No fumador,Femenino,Temporal,22.16,0,Censura
+888,60-65,No fumador,Masculino,Vida universal,14.15,1,Muerte
+889,60-65,Desconocido,Masculino,Otro,15.67,1,Muerte
+890,60-65,No fumador,Masculino,Otro,13.58,0,Censura
+891,60-65,No fumador,Masculino,Temporal,4.73,1,Muerte
+892,60-65,No fumador,Masculino,Temporal,9.58,1,Muerte
+893,66-70,No fumador,Masculino,Otro,18.81,1,Muerte
+894,71-75,No fumador,Masculino,Otro,5.22,1,Muerte
+895,60-65,No fumador,Masculino,Vida entera,34.56,0,Censura
+896,60-65,Fumador,Masculino,Otro,29.23,1,Muerte
+897,71-75,No fumador,Masculino,Otro,5.29,1,Muerte
+898,66-70,No fumador,Masculino,Otro,28.96,1,Muerte
+899,60-65,Desconocido,Masculino,Temporal,16.1,1,Muerte
+900,60-65,No fumador,Masculino,Temporal,4.96,1,Muerte
+901,66-70,No fumador,Masculino,Otro,14.73,1,Muerte
+902,60-65,No fumador,Masculino,Otro,39.19,1,Muerte
+903,66-70,No fumador,Femenino,Temporal,6.28,1,Muerte
+904,66-70,No fumador,Masculino,Otro,17.75,1,Muerte
+905,60-65,Desconocido,Masculino,Otro,17.95,1,Muerte
+906,66-70,No fumador,Masculino,Otro,16.44,0,Censura
+907,60-65,Desconocido,Masculino,Otro,49.7,0,Censura
+908,71-75,No fumador,Femenino,Otro,10.29,1,Muerte
+909,60-65,Desconocido,Masculino,Otro,32.26,0,Censura
+910,60-65,Desconocido,Masculino,Temporal,5.04,1,Muerte
+911,60-65,Fumador,Masculino,Otro,8.95,1,Muerte
+912,60-65,No fumador,Masculino,Otro,9.67,1,Muerte
+913,60-65,No fumador,Masculino,Vida universal,32.51,1,Muerte
+914,60-65,No fumador,Masculino,Otro,20.25,0,Censura
+915,60-65,No fumador,Femenino,Temporal,13.25,1,Muerte
+916,60-65,No fumador,Masculino,Vida universal,12.03,1,Muerte
+917,60-65,No fumador,Masculino,Vida entera,22.71,0,Censura
+918,71-75,No fumador,Masculino,Temporal,6.45,1,Muerte
+919,66-70,No fumador,Femenino,Temporal,25.65,1,Muerte
+920,71-75,No fumador,Masculino,Otro,17.12,1,Muerte
+921,60-65,No fumador,Femenino,Temporal,12.74,1,Muerte
+922,66-70,No fumador,Masculino,Temporal,10.03,1,Muerte
+923,60-65,Desconocido,Masculino,Temporal,16.79,0,Censura
+924,60-65,No fumador,Masculino,Vida universal,11.35,1,Muerte
+925,60-65,No fumador,Masculino,Otro,21.47,1,Muerte
+926,71-75,No fumador,Femenino,Temporal,4.32,1,Muerte
+927,60-65,No fumador,Masculino,Temporal,21.43,1,Muerte
+928,66-70,No fumador,Masculino,Otro,23.34,0,Censura
+929,60-65,No fumador,Femenino,Otro,33.99,1,Muerte
+930,60-65,No fumador,Masculino,Otro,6.57,1,Muerte
+931,60-65,No fumador,Masculino,Otro,5.64,0,Censura
+932,60-65,No fumador,Masculino,Temporal,6.53,1,Muerte
+933,71-75,No fumador,Femenino,Otro,14.73,0,Censura
+934,60-65,No fumador,Femenino,Vida universal,16.49,0,Censura
+935,60-65,No fumador,Masculino,Otro,23.81,1,Muerte
+936,60-65,No fumador,Masculino,Otro,9.85,1,Muerte
+937,60-65,No fumador,Masculino,Temporal,9.85,1,Muerte
+938,60-65,Desconocido,Femenino,Otro,19.55,1,Muerte
+939,60-65,No fumador,Masculino,Otro,6.19,1,Muerte
+940,60-65,No fumador,Masculino,Otro,34.62,0,Censura
+941,66-70,Desconocido,Masculino,Otro,28.14,1,Muerte
+942,60-65,No fumador,Masculino,Temporal,0.27,1,Muerte
+943,66-70,Desconocido,Masculino,Temporal,13.89,1,Muerte
+944,60-65,No fumador,Masculino,Vida universal,8.44,0,Censura
+945,60-65,No fumador,Femenino,Temporal,31.51,0,Censura
+946,66-70,No fumador,Masculino,Otro,25.3,1,Muerte
+947,60-65,Fumador,Masculino,Otro,2.99,1,Muerte
+948,66-70,No fumador,Femenino,Otro,17.48,0,Censura
+949,66-70,Desconocido,Masculino,Otro,4.68,0,Censura
+950,60-65,No fumador,Masculino,Otro,1.83,1,Muerte
+951,60-65,No fumador,Femenino,Otro,36.35,1,Muerte
+952,60-65,No fumador,Femenino,Vida entera,13.06,0,Censura
+953,66-70,Fumador,Masculino,Temporal,2.92,1,Muerte
+954,71-75,No fumador,Masculino,Otro,12.92,1,Muerte
+955,60-65,No fumador,Femenino,Otro,28.23,1,Muerte
+956,60-65,No fumador,Femenino,Temporal,24.79,0,Censura
+957,60-65,No fumador,Masculino,Temporal,15.54,1,Muerte
+958,66-70,No fumador,Femenino,Otro,33.74,1,Muerte
+959,66-70,No fumador,Femenino,Temporal,8.72,1,Muerte
+960,60-65,Desconocido,Masculino,Vida universal,4.8,1,Muerte
+961,66-70,No fumador,Masculino,Temporal,6.04,1,Muerte
+962,66-70,No fumador,Masculino,Otro,4,1,Muerte
+963,60-65,No fumador,Femenino,Otro,12.87,1,Muerte
+964,66-70,No fumador,Masculino,Otro,16.79,0,Censura
+965,60-65,No fumador,Masculino,Otro,4.86,1,Muerte
+966,76-80,No fumador,Femenino,Temporal,4.75,1,Muerte
+967,60-65,No fumador,Masculino,Otro,25.11,1,Muerte
+968,66-70,Desconocido,Masculino,Otro,6.5,1,Muerte
+969,60-65,No fumador,Masculino,Otro,2.94,1,Muerte
+970,60-65,No fumador,Masculino,Temporal,8.8,1,Muerte
+971,66-70,No fumador,Masculino,Otro,13.82,0,Censura
+972,66-70,No fumador,Femenino,Temporal,15.17,1,Muerte
+973,66-70,No fumador,Masculino,Otro,12.53,0,Censura
+974,60-65,Desconocido,Femenino,Otro,17.9,0,Censura
+975,66-70,No fumador,Femenino,Otro,35.14,1,Muerte
+976,60-65,No fumador,Masculino,Otro,27.45,1,Muerte
+977,60-65,No fumador,Masculino,Otro,14.2,1,Muerte
+978,60-65,No fumador,Femenino,Otro,43.75,0,Censura
+979,60-65,No fumador,Masculino,Otro,25.31,0,Censura
+980,66-70,Desconocido,Masculino,Otro,5.88,1,Muerte
+981,60-65,No fumador,Masculino,Temporal,6.27,1,Muerte
+982,66-70,No fumador,Masculino,Temporal,15.04,1,Muerte
+983,60-65,No fumador,Masculino,Temporal,6.91,1,Muerte
+984,60-65,Desconocido,Masculino,Temporal,14.19,1,Muerte
+985,66-70,No fumador,Femenino,Vida universal,5.14,1,Muerte
+986,60-65,No fumador,Masculino,Otro,25.77,0,Censura
+987,71-75,No fumador,Masculino,Temporal,5.57,1,Muerte
+988,60-65,No fumador,Femenino,Otro,38.02,1,Muerte
+989,66-70,No fumador,Femenino,Otro,13.89,1,Muerte
+990,60-65,No fumador,Masculino,Temporal,27.28,1,Muerte
+991,60-65,No fumador,Masculino,Otro,14.41,1,Muerte
+992,60-65,Fumador,Masculino,Otro,11.8,1,Muerte
+993,60-65,No fumador,Masculino,Temporal,14.86,1,Muerte
+994,60-65,No fumador,Masculino,Vida entera,45.61,1,Muerte
+995,66-70,Desconocido,Femenino,Otro,4.04,1,Muerte
+996,60-65,Desconocido,Masculino,Temporal,24.23,1,Muerte
+997,60-65,No fumador,Masculino,Otro,20.61,1,Muerte
+998,71-75,Desconocido,Femenino,Otro,29.86,1,Muerte
+999,60-65,No fumador,Femenino,Otro,8.64,1,Muerte
+1000,66-70,No fumador,Masculino,Otro,39.7,0,Censura
